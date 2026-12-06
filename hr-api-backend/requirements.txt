@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+groq
+python-dotenv
+pandas
+numpy
+joblib
+# Same version Member 2 used to save the models (Python 3.14)
+scikit-learn==1.9.1
